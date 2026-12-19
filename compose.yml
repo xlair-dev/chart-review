@@ -1,6 +1,6 @@
 services:
   chart-review:
-    image: ${CHART_REVIEW_IMAGE:-ghcr.io/xlair-dev/chart-review:latest@sha256:c32f10925e88c64f5ff4b827c3b4908cdd776410f3287ca8c657810517bc7d1a}
+    image: ${CHART_REVIEW_IMAGE:-ghcr.io/xlair-dev/chart-review:latest@sha256:4453521244a31f7d35b2d2f9545eeb639527b446109b4178b113884850c9893b}
     container_name: chart-review
     ports:
       - "${HOST_PORT:-3000}:3000"
